@@ -1,0 +1,1364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saoradh Nuacht - Complete Articles with Real Images</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 30px auto;
+            max-width: 1400px;
+            padding: 0 20px;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+        h1 {
+            color: #1d8f44;
+            border-bottom: 3px solid #1d8f44;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #1d8f44;
+            margin-top: 30px;
+            padding-left: 10px;
+            border-left: 5px solid #1d8f44;
+        }
+
+        .stats-container {
+            background: white;
+            padding: 20px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin: 20px 0 30px 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+        .stat-item {
+            text-align: center;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        .stat-value {
+            font-size: 32px;
+            font-weight: bold;
+            color: #1d8f44;
+            display: block;
+        }
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin: 20px 0;
+        }
+        th {
+            background-color: #1d8f44;
+            color: white;
+            padding: 12px 10px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #e0e0e0;
+            vertical-align: middle;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .url-link {
+            color: #1d8f44;
+            text-decoration: none;
+            font-size: 13px;
+            word-break: break-all;
+        }
+        .url-link:hover {
+            text-decoration: underline;
+            color: #0f5e2c;
+        }
+        .no-column {
+            text-align: center;
+            font-weight: bold;
+            color: #1d8f44;
+        }
+
+        .images-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+        .image-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .image-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+        .image-header {
+            background-color: #1d8f44;
+            color: white;
+            padding: 10px 15px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .image-badge {
+            background-color: white;
+            color: #1d8f44;
+            padding: 3px 8px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .image-container {
+            width: 100%;
+            height: 250px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f0f0f0;
+        }
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .image-container img:hover {
+            transform: scale(1.05);
+        }
+        .image-footer {
+            padding: 10px 15px;
+            background-color: #f8f9fa;
+            color: #666;
+            font-size: 13px;
+            border-top: 1px solid #e0e0e0;
+        }
+        .filename {
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+            color: #999;
+        }
+
+        .info-box {
+            background: white;
+            padding: 25px 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            margin: 30px 0;
+        }
+        .info-box h3 {
+            color: #1d8f44;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+        .info-box ul {
+            padding-left: 20px;
+        }
+        .info-box li {
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #ddd;
+            color: #666;
+            font-size: 14px;
+        }
+        .generated-time {
+            color: #999;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+        .folder-path {
+            background: #e8f5e9;
+            padding: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>📚 Saoradh Nuacht - Complete Articles with Real Images</h1>
+
+    <!-- Statistics Section -->
+    <h2>📊 Statistics</h2>
+    <div class="stats-container">
+        <div class="stat-item">
+            <span class="stat-value">47</span>
+            <span class="stat-label">Total Articles</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-value">8,484</span>
+            <span class="stat-label">Total Words</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-value">47</span>
+            <span class="stat-label">Article Images</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-value">50</span>
+            <span class="stat-label">Real Images</span>
+        </div>
+        <div class="stat-item">
+            <span class="stat-value">2026-03-19</span>
+            <span class="stat-label">Generated</span>
+        </div>
+    </div>
+
+    <!-- Image Folder Info -->
+    <div class="folder-path">
+        📁 Images folder: /Users/lijiaju/Desktop/images<br>
+        📸 Found 50 image files
+    </div>
+
+    <!-- Matched Articles Table -->
+    <h2>✅ Matched Articles (47 items)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>No.</th>
+                <th>Article Title</th>
+                <th>Date</th>
+                <th>Words</th>
+                <th>Images</th>
+                <th>URL</th>
+            </tr>
+        </thead>
+        <tbody>
+
+            <tr>
+                <td class="no-column">001</td>
+                <td><strong>Partition, Profit, and Poverty</strong></td>
+                <td>2026-01-21</td>
+                <td style="text-align:center;">38</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/partition-profit-and-poverty" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/partition-profit-and-poverty</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">002</td>
+                <td><strong>Tyrone Workers Must Not Pay for Corporate Greed</strong></td>
+                <td>2026-01-21</td>
+                <td style="text-align:center;">173</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/tyrone-workers-must-not-pay-for-corporate-greed" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/tyrone-workers-must-not-pay-for-corporate-greed</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">003</td>
+                <td><strong>Saoradh Delivers Letter of Condolences To Cuban Ambassador</strong></td>
+                <td>2026-01-20</td>
+                <td style="text-align:center;">112</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-delivers-letter-of-condolences-to-cuban-ambassador" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-delivers-letter-of-condolences-to-cuban-ambassador</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">004</td>
+                <td><strong>Force Is Policy - The Reality of British Policing</strong></td>
+                <td>2026-01-20</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/force-is-policy---the-reality-of-british-policing" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/force-is-policy---the-reality-of-british-policing</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">005</td>
+                <td><strong>Brendan "The Dark" Hughes Commemoration</strong></td>
+                <td>2026-01-20</td>
+                <td style="text-align:center;">137</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/brendan-%E2%80%9Cthe-dark%E2%80%9D-hughes-commemoration" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/brendan-%E2%80%9Cthe-dark%E2%80%9D-hughes-commemoration</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">006</td>
+                <td><strong>Saoradh Condemn Latest Financial Attack</strong></td>
+                <td>2026-01-19</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-condemn-latest-financial-attack" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-condemn-latest-financial-attack</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">007</td>
+                <td><strong>Kieran McCool: Justice Delayed, Repression Delivered</strong></td>
+                <td>2026-01-14</td>
+                <td style="text-align:center;">197</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/kieran-mccool-justice-delayed-repression-delivered" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/kieran-mccool-justice-delayed-repression-delivered</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">008</td>
+                <td><strong>Saoradh Condemns State-Backed Smear of Republican Communities</strong></td>
+                <td>2026-01-14</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-condemns-state-backed-smear-of-republican-communities" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-condemns-state-backed-smear-of-republican-communities</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">009</td>
+                <td><strong>Saoradh Slam The Claim Stormont Is Genuine And Democratic</strong></td>
+                <td>2026-01-14</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-slam-the-claim-stormont-is-genuine-and-democratic" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-slam-the-claim-stormont-is-genuine-and-democratic</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">010</td>
+                <td><strong>No Selective Solidarity — From Ireland to Palestine Action</strong></td>
+                <td>2026-01-14</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/no-selective-solidarity-—-from-ireland-to-palestine-action" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/no-selective-solidarity-—-from-ireland-to-palestine-action</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">011</td>
+                <td><strong>Gold Mining = Colonial Extraction</strong></td>
+                <td>2026-01-14</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/gold-mining-colonial-extraction" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/gold-mining-colonial-extraction</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">012</td>
+                <td><strong>Saoradh New Year Statement 2026</strong></td>
+                <td>2025-12-31</td>
+                <td style="text-align:center;">29</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-new-year-statement-2026" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-new-year-statement-2026</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">013</td>
+                <td><strong>International Solidarity Against the Imperialist Attacks</strong></td>
+                <td>2025-12-16</td>
+                <td style="text-align:center;">145</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/international-solidarity-against-the-imperialist-attacks" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/international-solidarity-against-the-imperialist-attacks</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">014</td>
+                <td><strong>Egyptian Arch Ambush Remembered in Newry</strong></td>
+                <td>2025-12-14</td>
+                <td style="text-align:center;">206</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/egyptian-arch-ambush-remembered-in-newry" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/egyptian-arch-ambush-remembered-in-newry</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">015</td>
+                <td><strong>Crown Forces Weapons Scandal and Blatant Double Standards</strong></td>
+                <td>2025-12-14</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/crown-forces-weapons-scandal-and-blatant-double-standards" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/crown-forces-weapons-scandal-and-blatant-double-standards</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">016</td>
+                <td><strong>Saoradh Belfast Members Receive Summons For Challenging PCSP</strong></td>
+                <td>2025-12-14</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-belfast-members-receive-summons-for-challenging-pcsp" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-belfast-members-receive-summons-for-challenging-pcsp</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">017</td>
+                <td><strong>The Arch of Defiance - Saoradh Remember Audacious IRA Ambush</strong></td>
+                <td>2025-12-14</td>
+                <td style="text-align:center;">220</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/the-arch-of-defiance---saoradh-remember-audacious-ira-ambush" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/the-arch-of-defiance---saoradh-remember-audacious-ira-ambush</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">018</td>
+                <td><strong>Selective Solidarity Isn't Solidarity</strong></td>
+                <td>2025-12-11</td>
+                <td style="text-align:center;">212</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/selective-solidarity-isn’t-solidarity" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/selective-solidarity-isn’t-solidarity</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">019</td>
+                <td><strong>Smash The Fash!</strong></td>
+                <td>2025-11-21</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/smash-the-fash" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/smash-the-fash</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">020</td>
+                <td><strong>Stalling Tactics, State Agenda</strong></td>
+                <td>2025-11-20</td>
+                <td style="text-align:center;">166</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/stalling-tactics-state-agenda" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/stalling-tactics-state-agenda</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">021</td>
+                <td><strong>Colonial Sanctions Without Conviction Condemned</strong></td>
+                <td>2025-11-08</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/colonial-sanctions-without-conviction-condemned" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/colonial-sanctions-without-conviction-condemned</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">022</td>
+                <td><strong>Saoradh Slam Sinn Féin Commemoration Plans</strong></td>
+                <td>2025-11-06</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/sinn-f%C3%A9in-plans-to-attend-british-army-commemoration-saoradh-con" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/sinn-f%C3%A9in-plans-to-attend-british-army-commemoration-saoradh-con</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">023</td>
+                <td><strong>Remembering Liam Sutcliffe - "The Pillar Man"</strong></td>
+                <td>2025-11-06</td>
+                <td style="text-align:center;">100</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/remembering-liam-sutcliffe-%E2%80%93-%E2%80%9Cthe-pillar-man%E2%80%9D" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/remembering-liam-sutcliffe-%E2%80%93-%E2%80%9Cthe-pillar-man%E2%80%9D</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">024</td>
+                <td><strong>Saoradh Newry Force Blood-Stained Poppy Stall to Be Moved</strong></td>
+                <td>2025-11-06</td>
+                <td style="text-align:center;">170</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-newry-force-blood-stained-poppy-stall-to-be-moved" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-newry-force-blood-stained-poppy-stall-to-be-moved</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">025</td>
+                <td><strong>Saoradh Denounce Blood-Stained Poppy Displays in Newry</strong></td>
+                <td>2025-11-06</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-denounce-blood-stained-poppy-displays-in-newry" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-denounce-blood-stained-poppy-displays-in-newry</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">026</td>
+                <td><strong>Saoradh Statement on the Not Guilty Verdict of British Soldier F</strong></td>
+                <td>2025-10-23</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-statement-on-the-not-guilty-verdict-of-british-soldier-f" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-statement-on-the-not-guilty-verdict-of-british-soldier-f</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">027</td>
+                <td><strong>MI5 Operative Exposed in County Tyrone</strong></td>
+                <td>2025-10-16</td>
+                <td style="text-align:center;">160</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/mi5-operative-exposed-in-county-tyrone" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/mi5-operative-exposed-in-county-tyrone</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">028</td>
+                <td><strong>The Republic Endures - Cavlan & Granaghan Interned</strong></td>
+                <td>2025-10-16</td>
+                <td style="text-align:center;">209</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/the-republic-endures---cavlan-granaghan-interned" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/the-republic-endures---cavlan-granaghan-interned</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">029</td>
+                <td><strong>Saoradh Slam British Army Recruitment Attempt at Magee University</strong></td>
+                <td>2025-10-14</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-slam-british-army-recruitment-attempt-at-magee-university" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-slam-british-army-recruitment-attempt-at-magee-university</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">030</td>
+                <td><strong>Newry to Palestine: Solidarity Unbroken Despite RUC Harassment</strong></td>
+                <td>2025-10-12</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/newry-to-palestine-solidarity-unbroken-despite-ruc-harassment" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/newry-to-palestine-solidarity-unbroken-despite-ruc-harassment</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">031</td>
+                <td><strong>Defiant Saoradh Protest in Newry Against RUC Normalisation</strong></td>
+                <td>2025-09-19</td>
+                <td style="text-align:center;">55</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/defiant-saoradh-protest-in-newry-against-ruc-normalisation" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/defiant-saoradh-protest-in-newry-against-ruc-normalisation</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">032</td>
+                <td><strong>Dublin Assists MI5 Intimidation</strong></td>
+                <td>2025-09-18</td>
+                <td style="text-align:center;">150</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/dublin-assists-mi5-intimidation" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/dublin-assists-mi5-intimidation</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">033</td>
+                <td><strong>MI5 Repression and Sinn Féin's Hypocrisy</strong></td>
+                <td>2025-09-16</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/mi5-repression-and-sinn-f%C3%A9in%E2%80%99s-hypocrisy" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/mi5-repression-and-sinn-f%C3%A9in%E2%80%99s-hypocrisy</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">034</td>
+                <td><strong>Charges Against Nick Donnelly and Gary McNally Dismissed</strong></td>
+                <td>2025-09-15</td>
+                <td style="text-align:center;">132</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/charges-against-nick-donnelly-and-gary-mcnally-dismissed" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/charges-against-nick-donnelly-and-gary-mcnally-dismissed</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">035</td>
+                <td><strong>Activists Distribute Newly-Launched Newsletter Edition</strong></td>
+                <td>2025-09-15</td>
+                <td style="text-align:center;">192</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/activists-distribute-newly-launched-newsletter-edition" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/activists-distribute-newly-launched-newsletter-edition</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">036</td>
+                <td><strong>A Prisoner's Perspective: Why the World Won't Act on Palestine</strong></td>
+                <td>2025-09-05</td>
+                <td style="text-align:center;">67</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/a-prisoner%E2%80%99s-perspective-why-the-world-won%E2%80%99t-act-on-palestine" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/a-prisoner%E2%80%99s-perspective-why-the-world-won%E2%80%99t-act-on-palestine</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">037</td>
+                <td><strong>Oppose British Army Presence at Job Fair in Derry</strong></td>
+                <td>2025-09-05</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/oppose-british-army-presence-at-job-fair-in-derry" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/oppose-british-army-presence-at-job-fair-in-derry</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">038</td>
+                <td><strong>Opinion Piece: Immigration in the Free State</strong></td>
+                <td>2025-09-04</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/opinion-piece-immigration-in-the-free-state" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/opinion-piece-immigration-in-the-free-state</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">039</td>
+                <td><strong>Almost Four Years Interned: Seán Walsh Released on Bail</strong></td>
+                <td>2025-09-04</td>
+                <td style="text-align:center;">88</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/almost-four-years-interned-se%C3%A1n-walsh-released-on-bail" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/almost-four-years-interned-se%C3%A1n-walsh-released-on-bail</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">040</td>
+                <td><strong>Murphy & Robinson: Free in Name, Prisoners in Reality</strong></td>
+                <td>2025-08-20</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/murphy-robinson-free-in-name-prisoners-in-reality" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/murphy-robinson-free-in-name-prisoners-in-reality</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">041</td>
+                <td><strong>Unbroken: Abdallah Walks Free After 41 Years</strong></td>
+                <td>2025-07-25</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/unbroken-abdallah-walks-free-after-41-years" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/unbroken-abdallah-walks-free-after-41-years</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">042</td>
+                <td><strong>Stephen Murney Released Without Charge After Political Arrest</strong></td>
+                <td>2025-07-24</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/stephen-murney-released-without-charge-after-political-arrest" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/stephen-murney-released-without-charge-after-political-arrest</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">043</td>
+                <td><strong>Saoradh Chairperson Victim of Extreme Political Policing</strong></td>
+                <td>2025-07-24</td>
+                <td style="text-align:center;">74</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-chairperson-victim-of-extreme-political-policing" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-chairperson-victim-of-extreme-political-policing</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">044</td>
+                <td><strong>Saoradh Condemn Harassment of Republicans at Ports and Airports</strong></td>
+                <td>2025-07-17</td>
+                <td style="text-align:center;">217</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/saoradh-condemn-harassment-of-republicans-at-ports-and-airports" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/saoradh-condemn-harassment-of-republicans-at-ports-and-airports</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">045</td>
+                <td><strong>Stormont: A Corrupt Cabal Bleeding Our Communities Dry</strong></td>
+                <td>2025-07-17</td>
+                <td style="text-align:center;">223</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/stormont-a-corrupt-cabal-bleeding-our-communities-dry" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/stormont-a-corrupt-cabal-bleeding-our-communities-dry</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">046</td>
+                <td><strong>Bigotry in Comber: Orange Order Targets Irish Children</strong></td>
+                <td>2025-07-17</td>
+                <td style="text-align:center;">185</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/bigotry-in-comber-orange-order-targets-irish-children" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/bigotry-in-comber-orange-order-targets-irish-children</a></td>
+            </tr>
+            <tr>
+                <td class="no-column">047</td>
+                <td><strong>Mural Unveiling for Kevin Hannaway Draws Hundreds in Belfast</strong></td>
+                <td>2025-07-14</td>
+                <td style="text-align:center;">144</td>
+                <td style="text-align:center;">1</td>
+                <td><a href="https://saoradh.irish/saoradh-nuacht/f/mural-unveiling-for-kevin-hannaway-draws-hundreds-in-belfast" class="url-link" target="_blank">https://saoradh.irish/saoradh-nuacht/f/mural-unveiling-for-kevin-hannaway-draws-hundreds-in-belfast</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>🖼️ Real Images Gallery (50 images)</h2>
+    <div class="images-gallery">
+
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 001</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/001_Partition_Profit_and_Poverty_0.jpg" alt="001_Partition_Profit_and_Poverty_0.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">001_Partition_Profit_and_Poverty_0.jpg</span><br>
+                <strong>Size:</strong> 64.2 KB<br>
+                <strong>Path:</strong> images/001_Partition_Profit_and_Poverty_0.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 002</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/002_Tyrone_Workers_Must_Not_Pay_for_Corp.jpg" alt="002_Tyrone_Workers_Must_Not_Pay_for_Corp.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">002_Tyrone_Workers_Must_Not_Pay_for_Corp.jpg</span><br>
+                <strong>Size:</strong> 214.5 KB<br>
+                <strong>Path:</strong> images/002_Tyrone_Workers_Must_Not_Pay_for_Corp.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 003</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/003_Saoradh_Delivers_Letter_of_Condolenc.jpg" alt="003_Saoradh_Delivers_Letter_of_Condolenc.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">003_Saoradh_Delivers_Letter_of_Condolenc.jpg</span><br>
+                <strong>Size:</strong> 166.8 KB<br>
+                <strong>Path:</strong> images/003_Saoradh_Delivers_Letter_of_Condolenc.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 004</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/004_Force_Is_Policy_The_Reality_of_Briti.jpg" alt="004_Force_Is_Policy_The_Reality_of_Briti.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">004_Force_Is_Policy_The_Reality_of_Briti.jpg</span><br>
+                <strong>Size:</strong> 111.5 KB<br>
+                <strong>Path:</strong> images/004_Force_Is_Policy_The_Reality_of_Briti.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 005</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/005_Brendan_The_Dark_Hughes_Commemoratio.jpg" alt="005_Brendan_The_Dark_Hughes_Commemoratio.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">005_Brendan_The_Dark_Hughes_Commemoratio.jpg</span><br>
+                <strong>Size:</strong> 163.2 KB<br>
+                <strong>Path:</strong> images/005_Brendan_The_Dark_Hughes_Commemoratio.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 006</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/006_Saoradh_Condemn_Latest_Financial_Att.jpg" alt="006_Saoradh_Condemn_Latest_Financial_Att.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">006_Saoradh_Condemn_Latest_Financial_Att.jpg</span><br>
+                <strong>Size:</strong> 143.3 KB<br>
+                <strong>Path:</strong> images/006_Saoradh_Condemn_Latest_Financial_Att.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 007</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/007_Kieran_McCool_Justice_Delayed_Repres.jpg" alt="007_Kieran_McCool_Justice_Delayed_Repres.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">007_Kieran_McCool_Justice_Delayed_Repres.jpg</span><br>
+                <strong>Size:</strong> 56.1 KB<br>
+                <strong>Path:</strong> images/007_Kieran_McCool_Justice_Delayed_Repres.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 008</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/008_Saoradh_Condemns_State_Backed_Smear_.jpg" alt="008_Saoradh_Condemns_State_Backed_Smear_.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">008_Saoradh_Condemns_State_Backed_Smear_.jpg</span><br>
+                <strong>Size:</strong> 29.1 KB<br>
+                <strong>Path:</strong> images/008_Saoradh_Condemns_State_Backed_Smear_.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 009</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/009_Saoradh_Slam_The_Claim_Stormont_Is_G.jpg" alt="009_Saoradh_Slam_The_Claim_Stormont_Is_G.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">009_Saoradh_Slam_The_Claim_Stormont_Is_G.jpg</span><br>
+                <strong>Size:</strong> 82.1 KB<br>
+                <strong>Path:</strong> images/009_Saoradh_Slam_The_Claim_Stormont_Is_G.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 010</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/010_No_Selective_Solidarity_From_Ireland.jpg" alt="010_No_Selective_Solidarity_From_Ireland.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">010_No_Selective_Solidarity_From_Ireland.jpg</span><br>
+                <strong>Size:</strong> 107.6 KB<br>
+                <strong>Path:</strong> images/010_No_Selective_Solidarity_From_Ireland.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 011</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/011_Gold_Mining_Colonial_Extraction_0.jpg" alt="011_Gold_Mining_Colonial_Extraction_0.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">011_Gold_Mining_Colonial_Extraction_0.jpg</span><br>
+                <strong>Size:</strong> 357.7 KB<br>
+                <strong>Path:</strong> images/011_Gold_Mining_Colonial_Extraction_0.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 012</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/012_Saoradh_New_Year_Statement_2026_0.jpg" alt="012_Saoradh_New_Year_Statement_2026_0.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">012_Saoradh_New_Year_Statement_2026_0.jpg</span><br>
+                <strong>Size:</strong> 114.8 KB<br>
+                <strong>Path:</strong> images/012_Saoradh_New_Year_Statement_2026_0.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 013</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/013_International_Solidarity_Against_the.jpg" alt="013_International_Solidarity_Against_the.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">013_International_Solidarity_Against_the.jpg</span><br>
+                <strong>Size:</strong> 234.7 KB<br>
+                <strong>Path:</strong> images/013_International_Solidarity_Against_the.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 014</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/014_Egyptian_Arch_Ambush_Remembered_in_N.jpg" alt="014_Egyptian_Arch_Ambush_Remembered_in_N.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">014_Egyptian_Arch_Ambush_Remembered_in_N.jpg</span><br>
+                <strong>Size:</strong> 545.7 KB<br>
+                <strong>Path:</strong> images/014_Egyptian_Arch_Ambush_Remembered_in_N.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 015</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/015_Crown_Forces_Weapons_Scandal_and_Bla.jpg" alt="015_Crown_Forces_Weapons_Scandal_and_Bla.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">015_Crown_Forces_Weapons_Scandal_and_Bla.jpg</span><br>
+                <strong>Size:</strong> 148.6 KB<br>
+                <strong>Path:</strong> images/015_Crown_Forces_Weapons_Scandal_and_Bla.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 016</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/016_Saoradh_Belfast_Members_Receive_Summ.jpg" alt="016_Saoradh_Belfast_Members_Receive_Summ.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">016_Saoradh_Belfast_Members_Receive_Summ.jpg</span><br>
+                <strong>Size:</strong> 62.8 KB<br>
+                <strong>Path:</strong> images/016_Saoradh_Belfast_Members_Receive_Summ.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 017</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/017_The_Arch_of_Defiance_Saoradh_Remembe.jpg" alt="017_The_Arch_of_Defiance_Saoradh_Remembe.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">017_The_Arch_of_Defiance_Saoradh_Remembe.jpg</span><br>
+                <strong>Size:</strong> 212.6 KB<br>
+                <strong>Path:</strong> images/017_The_Arch_of_Defiance_Saoradh_Remembe.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 018</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/018_Selective_Solidarity_Isnt_Solidarity.jpg" alt="018_Selective_Solidarity_Isnt_Solidarity.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">018_Selective_Solidarity_Isnt_Solidarity.jpg</span><br>
+                <strong>Size:</strong> 105.1 KB<br>
+                <strong>Path:</strong> images/018_Selective_Solidarity_Isnt_Solidarity.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 019</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/019_Smash_The_Fash_0.jpg" alt="019_Smash_The_Fash_0.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">019_Smash_The_Fash_0.jpg</span><br>
+                <strong>Size:</strong> 307.5 KB<br>
+                <strong>Path:</strong> images/019_Smash_The_Fash_0.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 020</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/020_Stalling_Tactics_State_Agenda_0.jpg" alt="020_Stalling_Tactics_State_Agenda_0.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">020_Stalling_Tactics_State_Agenda_0.jpg</span><br>
+                <strong>Size:</strong> 92.4 KB<br>
+                <strong>Path:</strong> images/020_Stalling_Tactics_State_Agenda_0.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 021</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/021_Colonial_Sanctions_Without_Convictio.jpg" alt="021_Colonial_Sanctions_Without_Convictio.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">021_Colonial_Sanctions_Without_Convictio.jpg</span><br>
+                <strong>Size:</strong> 137.0 KB<br>
+                <strong>Path:</strong> images/021_Colonial_Sanctions_Without_Convictio.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 022</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/022_Saoardh_Slam_Sinn_Féin_Commemoration.jpg" alt="022_Saoardh_Slam_Sinn_Féin_Commemoration.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">022_Saoardh_Slam_Sinn_Féin_Commemoration.jpg</span><br>
+                <strong>Size:</strong> 145.4 KB<br>
+                <strong>Path:</strong> images/022_Saoardh_Slam_Sinn_Féin_Commemoration.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 023</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/023_Remembering_Liam_Sutcliffe_The_Pilla.jpg" alt="023_Remembering_Liam_Sutcliffe_The_Pilla.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">023_Remembering_Liam_Sutcliffe_The_Pilla.jpg</span><br>
+                <strong>Size:</strong> 160.2 KB<br>
+                <strong>Path:</strong> images/023_Remembering_Liam_Sutcliffe_The_Pilla.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 024</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/024_Saoradh_Newry_Force_Blood_Stained_Po.jpg" alt="024_Saoradh_Newry_Force_Blood_Stained_Po.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">024_Saoradh_Newry_Force_Blood_Stained_Po.jpg</span><br>
+                <strong>Size:</strong> 400.1 KB<br>
+                <strong>Path:</strong> images/024_Saoradh_Newry_Force_Blood_Stained_Po.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 025</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/025_Saoradh_Denounce_Blood_Stained_Poppy.jpg" alt="025_Saoradh_Denounce_Blood_Stained_Poppy.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">025_Saoradh_Denounce_Blood_Stained_Poppy.jpg</span><br>
+                <strong>Size:</strong> 110.9 KB<br>
+                <strong>Path:</strong> images/025_Saoradh_Denounce_Blood_Stained_Poppy.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 026</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/026_Saoradh_Statement_on_the_Not_Guilty_.jpg" alt="026_Saoradh_Statement_on_the_Not_Guilty_.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">026_Saoradh_Statement_on_the_Not_Guilty_.jpg</span><br>
+                <strong>Size:</strong> 88.6 KB<br>
+                <strong>Path:</strong> images/026_Saoradh_Statement_on_the_Not_Guilty_.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 027</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/027_MI5_Operative_Exposed_in_County_Tyro.jpg" alt="027_MI5_Operative_Exposed_in_County_Tyro.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">027_MI5_Operative_Exposed_in_County_Tyro.jpg</span><br>
+                <strong>Size:</strong> 92.6 KB<br>
+                <strong>Path:</strong> images/027_MI5_Operative_Exposed_in_County_Tyro.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 028</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/028_The_Republic_Endures_Cavlan_Granagha.jpg" alt="028_The_Republic_Endures_Cavlan_Granagha.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">028_The_Republic_Endures_Cavlan_Granagha.jpg</span><br>
+                <strong>Size:</strong> 116.7 KB<br>
+                <strong>Path:</strong> images/028_The_Republic_Endures_Cavlan_Granagha.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 029</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/029_Saoradh_Slam_British_Army_Recruitmen.jpg" alt="029_Saoradh_Slam_British_Army_Recruitmen.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">029_Saoradh_Slam_British_Army_Recruitmen.jpg</span><br>
+                <strong>Size:</strong> 96.4 KB<br>
+                <strong>Path:</strong> images/029_Saoradh_Slam_British_Army_Recruitmen.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 030</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/030_Newry_to_Palestine_Solidarity_Unbrok.jpg" alt="030_Newry_to_Palestine_Solidarity_Unbrok.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">030_Newry_to_Palestine_Solidarity_Unbrok.jpg</span><br>
+                <strong>Size:</strong> 403.5 KB<br>
+                <strong>Path:</strong> images/030_Newry_to_Palestine_Solidarity_Unbrok.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 031</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/031_Defiant_Saoradh_Protest_in_Newry_Aga.jpg" alt="031_Defiant_Saoradh_Protest_in_Newry_Aga.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">031_Defiant_Saoradh_Protest_in_Newry_Aga.jpg</span><br>
+                <strong>Size:</strong> 431.7 KB<br>
+                <strong>Path:</strong> images/031_Defiant_Saoradh_Protest_in_Newry_Aga.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 032</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/032_Dublin_Assists_MI5_Intimidation_0.jpg" alt="032_Dublin_Assists_MI5_Intimidation_0.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">032_Dublin_Assists_MI5_Intimidation_0.jpg</span><br>
+                <strong>Size:</strong> 108.0 KB<br>
+                <strong>Path:</strong> images/032_Dublin_Assists_MI5_Intimidation_0.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 033</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/033_MI5_Repression_and_Sinn_Féins_Hypocr.jpg" alt="033_MI5_Repression_and_Sinn_Féins_Hypocr.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">033_MI5_Repression_and_Sinn_Féins_Hypocr.jpg</span><br>
+                <strong>Size:</strong> 70.6 KB<br>
+                <strong>Path:</strong> images/033_MI5_Repression_and_Sinn_Féins_Hypocr.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 034</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/034_Charges_Against_Nick_Donnelly_and_Ga.jpg" alt="034_Charges_Against_Nick_Donnelly_and_Ga.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">034_Charges_Against_Nick_Donnelly_and_Ga.jpg</span><br>
+                <strong>Size:</strong> 103.1 KB<br>
+                <strong>Path:</strong> images/034_Charges_Against_Nick_Donnelly_and_Ga.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 035</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/035_Activists_Distribute_Newly_Launched_.jpg" alt="035_Activists_Distribute_Newly_Launched_.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">035_Activists_Distribute_Newly_Launched_.jpg</span><br>
+                <strong>Size:</strong> 294.2 KB<br>
+                <strong>Path:</strong> images/035_Activists_Distribute_Newly_Launched_.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 036</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/036_A_Prisoners_Perspective_Why_the_Worl.jpg" alt="036_A_Prisoners_Perspective_Why_the_Worl.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">036_A_Prisoners_Perspective_Why_the_Worl.jpg</span><br>
+                <strong>Size:</strong> 81.9 KB<br>
+                <strong>Path:</strong> images/036_A_Prisoners_Perspective_Why_the_Worl.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 037</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/037_Oppose_British_Army_Presence_at_Job_.jpg" alt="037_Oppose_British_Army_Presence_at_Job_.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">037_Oppose_British_Army_Presence_at_Job_.jpg</span><br>
+                <strong>Size:</strong> 96.4 KB<br>
+                <strong>Path:</strong> images/037_Oppose_British_Army_Presence_at_Job_.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 038</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/038_Opinion_Piece_Immigration_in_the_Fre.jpg" alt="038_Opinion_Piece_Immigration_in_the_Fre.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">038_Opinion_Piece_Immigration_in_the_Fre.jpg</span><br>
+                <strong>Size:</strong> 214.5 KB<br>
+                <strong>Path:</strong> images/038_Opinion_Piece_Immigration_in_the_Fre.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 039</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/039_Almost_Four_Years_Interned_Seán_Wals.jpg" alt="039_Almost_Four_Years_Interned_Seán_Wals.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">039_Almost_Four_Years_Interned_Seán_Wals.jpg</span><br>
+                <strong>Size:</strong> 180.8 KB<br>
+                <strong>Path:</strong> images/039_Almost_Four_Years_Interned_Seán_Wals.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 040</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/040_Murphy_Robinson_Free_in_Name_Prisone.jpg" alt="040_Murphy_Robinson_Free_in_Name_Prisone.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">040_Murphy_Robinson_Free_in_Name_Prisone.jpg</span><br>
+                <strong>Size:</strong> 44.4 KB<br>
+                <strong>Path:</strong> images/040_Murphy_Robinson_Free_in_Name_Prisone.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 041</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/041_Unbroken_Abdallah_Walks_Free_After_4.jpg" alt="041_Unbroken_Abdallah_Walks_Free_After_4.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">041_Unbroken_Abdallah_Walks_Free_After_4.jpg</span><br>
+                <strong>Size:</strong> 181.0 KB<br>
+                <strong>Path:</strong> images/041_Unbroken_Abdallah_Walks_Free_After_4.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 042</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/042_Stephen_Murney_Released_Without_Char.jpg" alt="042_Stephen_Murney_Released_Without_Char.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">042_Stephen_Murney_Released_Without_Char.jpg</span><br>
+                <strong>Size:</strong> 159.3 KB<br>
+                <strong>Path:</strong> images/042_Stephen_Murney_Released_Without_Char.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 043</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/043_Saoradh_Chairperson_Victim_of_Extrem.jpg" alt="043_Saoradh_Chairperson_Victim_of_Extrem.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">043_Saoradh_Chairperson_Victim_of_Extrem.jpg</span><br>
+                <strong>Size:</strong> 65.4 KB<br>
+                <strong>Path:</strong> images/043_Saoradh_Chairperson_Victim_of_Extrem.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 044</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/044_Saoradh_Condemn_Harassment_of_Republ.jpg" alt="044_Saoradh_Condemn_Harassment_of_Republ.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">044_Saoradh_Condemn_Harassment_of_Republ.jpg</span><br>
+                <strong>Size:</strong> 124.2 KB<br>
+                <strong>Path:</strong> images/044_Saoradh_Condemn_Harassment_of_Republ.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 045</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/045_Stormont_A_Corrupt_Cabal_Bleeding_Ou.jpg" alt="045_Stormont_A_Corrupt_Cabal_Bleeding_Ou.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">045_Stormont_A_Corrupt_Cabal_Bleeding_Ou.jpg</span><br>
+                <strong>Size:</strong> 295.7 KB<br>
+                <strong>Path:</strong> images/045_Stormont_A_Corrupt_Cabal_Bleeding_Ou.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 046</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/046_Bigotry_in_Comber_Orange_Order_Targe.jpg" alt="046_Bigotry_in_Comber_Orange_Order_Targe.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">046_Bigotry_in_Comber_Orange_Order_Targe.jpg</span><br>
+                <strong>Size:</strong> 83.0 KB<br>
+                <strong>Path:</strong> images/046_Bigotry_in_Comber_Orange_Order_Targe.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 047</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/047_Mural_Unveiling_for_Kevin_Hannaway_D.jpg" alt="047_Mural_Unveiling_for_Kevin_Hannaway_D.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">047_Mural_Unveiling_for_Kevin_Hannaway_D.jpg</span><br>
+                <strong>Size:</strong> 657.4 KB<br>
+                <strong>Path:</strong> images/047_Mural_Unveiling_for_Kevin_Hannaway_D.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 048</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/048_Saoradh_Statement_on_Crown_Forces_Pr.jpg" alt="048_Saoradh_Statement_on_Crown_Forces_Pr.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">048_Saoradh_Statement_on_Crown_Forces_Pr.jpg</span><br>
+                <strong>Size:</strong> 151.5 KB<br>
+                <strong>Path:</strong> images/048_Saoradh_Statement_on_Crown_Forces_Pr.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 049</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/049_Truth_Behind_the_Raid_PSNIs_False_Dr.jpg" alt="049_Truth_Behind_the_Raid_PSNIs_False_Dr.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">049_Truth_Behind_the_Raid_PSNIs_False_Dr.jpg</span><br>
+                <strong>Size:</strong> 169.5 KB<br>
+                <strong>Path:</strong> images/049_Truth_Behind_the_Raid_PSNIs_False_Dr.jpg
+            </div>
+        </div>
+        <div class="image-card">
+            <div class="image-header">
+                <span>Image 050</span>
+                <span class="image-badge">JPG</span>
+            </div>
+            <div class="image-container">
+                <img src="images/050_Defiant_Kevin_Hannaway_Mural_WILL_Be.jpg" alt="050_Defiant_Kevin_Hannaway_Mural_WILL_Be.jpg" loading="lazy">
+            </div>
+            <div class="image-footer">
+                <strong>Filename:</strong> <span class="filename">050_Defiant_Kevin_Hannaway_Mural_WILL_Be.jpg</span><br>
+                <strong>Size:</strong> 151.7 KB<br>
+                <strong>Path:</strong> images/050_Defiant_Kevin_Hannaway_Mural_WILL_Be.jpg
+            </div>
+        </div>
+    </div>
+
+    <h2>📖 How to Use</h2>
+    <div class="info-box">
+        <h3>📌 Quick Guide</h3>
+        <ul>
+            <li><strong>View Articles:</strong> Click on any URL link to open the original article</li>
+            <li><strong>View Images:</strong> All 50 images are displayed directly in the gallery</li>
+            <li><strong>Copy Data:</strong> Select table content and paste into Excel (columns will be preserved)</li>
+            <li><strong>Search:</strong> Use <code>Cmd+F</code> (Mac) or <code>Ctrl+F</code> (Windows) to find articles</li>
+            <li><strong>Images Location:</strong> /Users/lijiaju/Desktop/images</li>
+        </ul>
+
+        <h3>📋 Tips</h3>
+        <ul>
+            <li>Hover over images to see zoom effect</li>
+            <li>Click on images to view full size (if supported by browser)</li>
+            <li>Images are loaded lazily for better performance</li>
+            <li>Table includes 47 articles with their metadata and links</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <p>Saoradh Nuacht Articles Database with Real Images Gallery</p>
+        <div class="generated-time">Generated on 2026-03-19 at 20:11:13</div>
+        <div class="generated-time">Images Folder: /Users/lijiaju/Desktop/images</div>
+    </div>
+</body>
+</html>
